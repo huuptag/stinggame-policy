@@ -1,0 +1,1 @@
+# stinggame-policy
